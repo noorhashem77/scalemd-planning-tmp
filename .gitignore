@@ -1,0 +1,4 @@
+.DS_Store
+
+# Upstream Temporal source used as local planning reference.
+/temporal/
