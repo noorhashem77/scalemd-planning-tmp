@@ -15,5 +15,3 @@ Linked secondary records through ReferralEntityRecord
 Current status through the primary record
 patient/provider filed copied from the primary record
 Activity history through ReferralEntityActivity
-
-
